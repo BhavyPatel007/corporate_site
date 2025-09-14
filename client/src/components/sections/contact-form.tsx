@@ -93,7 +93,7 @@ export function ContactForm() {
       </div>
       
       <form onSubmit={handleSubmit} className="space-y-4" data-testid="contact-form">
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <Label htmlFor="firstName" className="block text-sm font-medium mb-2">
               First Name *
@@ -104,7 +104,7 @@ export function ContactForm() {
               value={formData.firstName}
               onChange={(e) => handleInputChange("firstName", e.target.value)}
               placeholder="John"
-              className="w-full px-4 py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary"
+              className="w-full px-3 py-2 sm:px-4 sm:py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary text-sm sm:text-base"
               data-testid="input-firstName"
               required
             />
@@ -119,7 +119,7 @@ export function ContactForm() {
               value={formData.lastName}
               onChange={(e) => handleInputChange("lastName", e.target.value)}
               placeholder="Doe"
-              className="w-full px-4 py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary"
+              className="w-full px-3 py-2 sm:px-4 sm:py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary text-sm sm:text-base"
               data-testid="input-lastName"
               required
             />
@@ -136,7 +136,7 @@ export function ContactForm() {
             value={formData.email}
             onChange={(e) => handleInputChange("email", e.target.value)}
             placeholder="john@business.com"
-            className="w-full px-4 py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary"
+            className="w-full px-3 py-2 sm:px-4 sm:py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary text-sm sm:text-base"
             data-testid="input-email"
             required
           />
@@ -151,8 +151,8 @@ export function ContactForm() {
             type="tel"
             value={formData.phone}
             onChange={(e) => handleInputChange("phone", e.target.value)}
-            placeholder="(858) 555-0123"
-            className="w-full px-4 py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary"
+            placeholder="(615) 455-1905"
+            className="w-full px-3 py-2 sm:px-4 sm:py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary text-sm sm:text-base"
             data-testid="input-phone"
             required
           />
@@ -181,16 +181,16 @@ export function ContactForm() {
           <Label className="block text-sm font-medium mb-2">
             I'm interested in...
           </Label>
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-2">
             {interests.map((interest) => (
-              <div key={interest} className="flex items-center space-x-2">
+              <div key={interest} className="flex items-center space-x-3 py-1">
                 <Checkbox
                   id={interest}
                   checked={formData.interests.includes(interest)}
                   onCheckedChange={(checked) => handleInterestChange(interest, checked as boolean)}
                   data-testid={`checkbox-${interest.toLowerCase().replace(/\s+/g, '-')}`}
                 />
-                <Label htmlFor={interest} className="text-sm cursor-pointer">
+                <Label htmlFor={interest} className="text-sm cursor-pointer leading-relaxed">
                   {interest}
                 </Label>
               </div>
@@ -208,7 +208,7 @@ export function ContactForm() {
             onChange={(e) => handleInputChange("goals", e.target.value)}
             rows={3}
             placeholder="What are your main business goals for the next 6-12 months?"
-            className="w-full px-4 py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary"
+            className="w-full px-3 py-2 sm:px-4 sm:py-3 bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary text-sm sm:text-base"
             data-testid="textarea-goals"
           />
         </div>

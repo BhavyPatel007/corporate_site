@@ -16,13 +16,13 @@ export function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center min-h-[80vh]">
           <div className="space-y-6 lg:space-y-8 text-center lg:text-left">
             <div className="space-y-4 lg:space-y-6">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif font-bold leading-tight" data-testid="hero-headline">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif font-bold leading-tight animate-slide-up" data-testid="hero-headline">
                 <span className="text-foreground">Transform Your</span><br />
                 <span className="gradient-text">Digital Presence</span><br />
                 <span className="text-foreground">Into Revenue</span>
               </h1>
               
-              <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-lg mx-auto lg:mx-0" data-testid="hero-subheadline">
+              <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-lg mx-auto lg:mx-0 animate-fade-in" data-testid="hero-subheadline" style={{animationDelay: '0.2s'}}>
                 {HERO_SUBHEADLINES.primary}
               </p>
             </div>
@@ -30,16 +30,16 @@ export function HeroSection() {
             {/* Dual pathway CTAs */}
             <div className="space-y-4">
               <div className="grid sm:grid-cols-2 gap-4">
-                <GlassmorphismCard className="p-4 lg:p-6" hover>
+                <GlassmorphismCard className="p-4 lg:p-6 transition-smooth hover-lift animate-fade-in" hover style={{animationDelay: '0.4s'}}>
                   <div className="text-center space-y-3">
                     <div className="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform">
-                      <i className="fas fa-globe text-2xl text-primary"></i>
+                      <i className="fas fa-globe text-2xl text-accent"></i>
                     </div>
                     <h3 className="font-serif font-semibold text-base lg:text-lg" data-testid="pathway-new-title">Need a Website?</h3>
                     <p className="text-sm text-muted-foreground" data-testid="pathway-new-description">Start from scratch with a conversion-optimized design</p>
                     <Button 
                       asChild
-                      className="w-full bg-primary text-primary-foreground py-2 rounded-xl hover:bg-primary/90 transition-colors"
+                      className="w-full btn-primary"
                       data-testid="button-new-website"
                     >
                       <Link href="/contact">Get Started</Link>
@@ -47,7 +47,7 @@ export function HeroSection() {
                   </div>
                 </GlassmorphismCard>
                 
-                <GlassmorphismCard className="p-4 lg:p-6" hover>
+                <GlassmorphismCard className="p-4 lg:p-6 transition-smooth hover-lift animate-fade-in" hover style={{animationDelay: '0.6s'}}>
                   <div className="text-center space-y-3">
                     <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform">
                       <i className="fas fa-chart-line text-2xl text-accent"></i>
@@ -56,7 +56,7 @@ export function HeroSection() {
                     <p className="text-sm text-muted-foreground" data-testid="pathway-optimize-description">Optimize your existing site for better results</p>
                     <Button 
                       asChild
-                      className="w-full bg-accent text-accent-foreground py-2 rounded-xl hover:bg-accent/90 transition-colors"
+                      className="w-full btn-primary"
                       data-testid="button-optimize-website"
                     >
                       <Link href="/contact">Get Audit</Link>
@@ -68,7 +68,7 @@ export function HeroSection() {
               <div className="text-center pt-4">
                 <p className="text-sm text-muted-foreground flex items-center justify-center gap-2" data-testid="hero-social-proof">
                   <Star className="w-4 h-4 text-accent fill-current" />
-                  Trusted by 200+ San Diego businesses • Average 30% increase in leads
+                  Helping 20+ companies grow • Consistently delivering 30% more leads
                 </p>
               </div>
             </div>

@@ -1,6 +1,6 @@
 export function StatsSection() {
   const stats = [
-    { number: "200+", label: "Clients Served", testId: "stat-clients" },
+    { number: "20+", label: "Clients Served", testId: "stat-clients" },
     { number: "$2.4M", label: "Revenue Generated", testId: "stat-revenue" },
     { number: "98%", label: "Client Retention", testId: "stat-retention" }
   ];

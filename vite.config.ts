@@ -33,5 +33,8 @@ export default defineConfig({
       strict: true,
       deny: ["**/.*"],
     },
+    allowedHosts: [
+      "e3ce8ecb131f.ngrok-free.app", // ✅ add your ngrok domain
+    ],
   },
 });

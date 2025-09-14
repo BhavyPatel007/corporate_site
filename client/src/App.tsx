@@ -6,6 +6,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import ScrollToTop from "@/hooks/ScrollToTop";
 
 // Page imports
 import HomePage from "@/pages/home";
@@ -20,6 +21,7 @@ function Router() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
+      <ScrollToTop />
       <main>
         <Switch>
           <Route path="/" component={HomePage} />

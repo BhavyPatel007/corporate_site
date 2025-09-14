@@ -1,145 +1,170 @@
 export const COMPANY_INFO = {
-  name: "Aurora Digital",
-  tagline: "Local Revenue Acceleration",
-  description: "San Diego's premier digital marketing agency helping local businesses increase visibility, conversions, and revenue through our proven audit → optimize → convert process.",
-  phone: "(858) 555-0123",
-  email: "hello@auroradigital.com",
+  name: "Sameer Kanasagara",
+  tagline: "Full Stack & Mobile Developer",
+  description:
+    "I help startups, agencies, and businesses build scalable web and mobile apps using React, Next.js, Node.js, Flutter, and WordPress. With 7+ years of experience, I specialize in creating high-performing solutions that drive growth and user engagement.",
+  phone: "(615) 455-1905",
+  email: "sameerwork007@gmail.com",
   address: {
-    street: "123 Innovation Way",
-    city: "San Diego",
-    state: "CA",
-    zip: "92101",
-    country: "US"
+    street: "5423 Asheville Hwy",
+    city: "Knoxville",
+    state: "TN",
+    zip: "37914",
+    country: "USA",
   },
   geo: {
-    latitude: 32.7157,
-    longitude: -117.1611
+    latitude: 21.1702,
+    longitude: 72.8311,
   },
   social: {
-    linkedin: "https://www.linkedin.com/company/aurora-digital-sd",
-    twitter: "https://twitter.com/auroradigitalsd",
-    facebook: "https://www.facebook.com/auroradigitalsd"
+    linkedin: "https://www.linkedin.com/in/sameerkanasagara",
+    upwork:
+      "https://www.upwork.com/freelancers/~01fa04d16fb4cee23c?mp_source=share",
   },
-  website: "https://auroradigital.com"
+  website: "https://sameer-kanasagara.netlify.app/",
 };
 
 export const HERO_HEADLINES = {
-  primary: "Transform Your Digital Presence Into Revenue",
+  primary: "Build High-Performance Web & Mobile Apps That Scale",
   variations: [
-    "Turn Your Website Into a Revenue Machine",
-    "Generate More Leads While You Sleep"
-  ]
+    "Transform Your Ideas Into Scalable Digital Products",
+    "From Web to Mobile – I Deliver End-to-End Development",
+  ],
 };
 
 export const HERO_SUBHEADLINES = {
-  primary: "San Diego's premier digital marketing agency helping local businesses increase visibility, conversions, and revenue through our proven audit → optimize → convert process.",
+  primary:
+    "We help businesses turn ideas into scalable digital products that drive growth, conversions, and long-term customer trust.",
   variations: [
-    "We help San Diego businesses grow 30% more revenue in 6 months through conversion-optimized websites and strategic digital marketing.",
-    "Local expertise meets digital innovation. Transform your online presence into measurable business growth."
-  ]
+    "Your vision, built into high-performing web and mobile apps that deliver measurable results.",
+    "Partner with a developer who focuses on your success — from seamless user experiences to reliable, scalable solutions.",
+  ],
 };
+export const ABOUT_SUMMARY =
+  "I help businesses turn ideas into high-performing web and mobile applications that drive growth, increase engagement, and boost revenue.";
 
-export const ABOUT_SUMMARY = "Aurora Digital specializes in transforming local San Diego businesses into digital revenue powerhouses through strategic optimization and proven marketing methodologies.";
-
-export const ABOUT_STORY = `Founded by digital marketing veterans with over 15 years of combined experience, we understand that every business is unique. Our approach goes beyond generic solutions – we audit your current digital presence, optimize for maximum impact, and implement conversion strategies that turn visitors into paying customers. From La Jolla startups to downtown San Diego enterprises, we've helped hundreds of local businesses achieve measurable growth through our data-driven process.`;
+export const ABOUT_STORY = `I specialize in building scalable applications across web and mobile platforms that deliver real business value. From responsive React/Next.js websites to Flutter and Native Android/iOS apps, I focus on creating seamless experiences that engage users and drive measurable results. My approach is simple: understand your goals, design the right solution, and deliver high-quality software that helps your business succeed.`;
 
 export const TESTIMONIALS = [
   {
-    name: "Sarah Chen",
-    company: "Pacific Coastal Realty",
+    name: "Adam Sea Team",
+    rating: 5,
+    company: "Adam Sea – E-Commerce Marketplace",
+    role: "Founder",
+    challenge:
+      "Needed a seamless e-commerce platform to attract boat enthusiasts and increase sales.",
+    content:
+      "The platform now delivers a smooth browsing and purchasing experience. Daily visitors and sales have grown significantly.",
+    results: "+220% sales",
+    url: "https://adamsea.com",
+  },
+  {
+    name: "Infinity Limited",
+    rating: 5,
+    company: "Engineering & Consulting Firm",
+    role: "Managing Director",
+    challenge:
+      "Outdated site made project management and client inquiries difficult.",
+    content:
+      "The new website makes managing projects effortless. Client inquiries and SEO performance improved noticeably.",
+    results: "+185% inquiries",
+    url: "https://www.infinity-limited.com/",
+  },
+  {
+    name: "Solum SW",
+    rating: 5,
+    company: "UK Groundworks Specialist",
     role: "Owner",
-    content: "Aurora Digital transformed our real estate website and increased our lead generation by 287% in just 4 months. Their local SEO strategy helped us dominate San Diego property searches.",
-    rating: 5,
-    results: "+287% leads"
+    challenge:
+      "Needed a dynamic site to showcase projects and generate more leads.",
+    content:
+      "The WordPress site generated more project leads and enhanced online visibility effectively.",
+    results: "+2.5× leads",
+    url: "https://www.solumsw.com/",
   },
   {
-    name: "Miguel Rodriguez",
-    company: "Sunset Grill",
-    role: "General Manager",
-    content: "Our restaurant saw a 445% increase in online orders after Aurora Digital redesigned our website. The mobile optimization was game-changing for our delivery business.",
+    name: "DressStyler",
     rating: 5,
-    results: "+445% online orders"
+    company: "E-Commerce Fashion Retailer",
+    role: "Owner",
+    challenge:
+      "Existing online store had low conversions and poor checkout flow.",
+    content:
+      "The redesigned store improved checkout flow and boosted sales. Repeat customers increased significantly.",
+    results: "+312% sales",
+    url: "https://dressstyler.com/",
   },
-  {
-    name: "Dr. Jennifer Walsh",
-    company: "Wellness Medical Group",
-    role: "Practice Owner",
-    content: "Patient appointments increased 198% after our website optimization. The team's understanding of healthcare marketing compliance was exceptional.",
-    rating: 5,
-    results: "+198% appointments"
-  }
 ];
 
 export const CASE_STUDIES = [
   {
-    title: "Local Restaurant Chain",
-    industry: "Food Service",
-    challenge: "Outdated websites not driving online orders or reservations",
-    solution: "Complete website redesign with online ordering system, local SEO optimization, Google Ads campaign",
+    title: "Adam Sea – E-Commerce Platform for Boat Enthusiasts",
+    industry: "E-Commerce / Marine",
+    challenge:
+      "Create a seamless online marketplace where boat buyers and sellers can connect with a smooth, trustworthy experience.",
+    solution:
+      "Built the front-end using ReactJS with TypeScript and Redux for state management. Focused on responsive design, performance optimization, and intuitive user flows to handle complex product listings.",
     results: {
-      revenue: "+234%",
-      orders: "+445%",
-      timeline: "6 months"
-    }
+      traffic: "+150%",
+      conversions: "+72%",
+      collaboration: "Successfully launched with cross-functional team support",
+    },
   },
   {
-    title: "Professional Law Firm",
-    industry: "Legal Services",
-    challenge: "Low online visibility and poor consultation booking rates",
-    solution: "SEO-optimized website redesign, local search optimization, lead nurturing system",
+    title: "AI Bible Study App",
+    industry: "Religion / Education",
+    challenge:
+      "Create an AI-powered research and study tool for Bible readers.",
+    solution:
+      "Flutter app with integrated AI APIs, push notifications, and offline mode.",
     results: {
-      consultations: "+198%",
-      visibility: "+156%",
-      timeline: "4 months"
-    }
+      users: "100K+",
+      engagement: "+70%",
+      timeline: "4 months",
+    },
   },
   {
-    title: "E-commerce Retailer",
-    industry: "Retail",
-    challenge: "High bounce rate and low conversion rates on existing site",
-    solution: "Conversion rate optimization, mobile-first redesign, payment flow improvement",
+    title: "Custom Shopify Store",
+    industry: "E-commerce",
+    challenge: "Low conversion rates and poor mobile performance.",
+    solution:
+      "Redesigned store with optimized checkout, SEO, and Shopify plugins.",
     results: {
-      sales: "+312%",
-      conversions: "+167%",
-      timeline: "3 months"
-    }
-  }
+      sales: "+85%",
+      conversions: "+65%",
+      timeline: "2 months",
+    },
+  },
 ];
 
 export const LOCAL_SEO_KEYWORDS = [
-  "San Diego digital marketing",
-  "website design San Diego",
-  "local SEO San Diego",
-  "San Diego web development",
-  "digital marketing agency San Diego",
-  "website optimization San Diego",
-  "conversion rate optimization San Diego",
-  "Google Ads San Diego",
-  "local business marketing San Diego",
-  "e-commerce development San Diego",
-  "mobile website design San Diego",
-  "San Diego online marketing"
+  "Full Stack Developer React Node",
+  "Flutter mobile app developer",
+  "React Native developer remote",
+  "Next.js web developer",
+  "Shopify & WordPress developer",
+  "Cross-platform app development",
+  "API integration developer",
+  "freelance JavaScript developer",
 ];
 
 export const LONG_TAIL_KEYWORDS = [
-  "how to increase local business revenue San Diego",
-  "best digital marketing agency for small businesses San Diego",
-  "website redesign services for restaurants San Diego",
-  "local SEO services for healthcare practices San Diego",
-  "conversion optimization for e-commerce San Diego",
-  "Google Business Profile optimization San Diego",
-  "mobile-first website design San Diego businesses",
-  "digital marketing ROI improvement San Diego"
+  "hire full stack developer React Node Flutter",
+  "best freelance app developer for startups",
+  "custom WordPress and Shopify development",
+  "cross-platform app developer remote hire",
+  "API integration and cloud deployment expert",
+  "mobile app developer with Firebase AWS",
 ];
 
 export const SEO_TITLES = [
-  "Aurora Digital - Local Revenue Acceleration | San Diego Digital Marketing",
-  "San Diego Digital Marketing Agency | Aurora Digital Revenue Growth",
-  "Website Design & SEO San Diego | Aurora Digital Marketing Services"
+  "Sameer Kanasagara - Full Stack & Mobile Developer",
+  "React, Node.js, Flutter Developer for Hire",
+  "Cross-Platform Mobile & Web Development Services",
 ];
 
 export const SEO_DESCRIPTIONS = [
-  "Aurora Digital helps San Diego businesses increase revenue through proven website optimization and digital marketing. Get 30% more leads in 6 months.",
-  "San Diego's premier digital marketing agency. Transform your website into a revenue machine with our audit → optimize → convert process. Free consultation.",
-  "Increase your local business revenue with Aurora Digital's proven strategies. Website design, SEO, and digital marketing services for San Diego businesses."
+  "Full Stack & Mobile Developer with 7+ years of experience. Specializing in React, Next.js, Node.js, Flutter, and WordPress.",
+  "Hire an experienced developer to build scalable web and mobile apps. End-to-end solutions from MVP to full launch.",
+  "React, Node.js, Flutter, and Shopify developer helping startups and businesses create high-performance digital products.",
 ];

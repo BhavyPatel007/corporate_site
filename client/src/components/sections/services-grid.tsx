@@ -20,7 +20,7 @@ export function ServicesGrid() {
     },
     {
       icon: Smartphone,
-      title: "Mobile Optimization",
+      title: "Mobile and Web Optimization",
       description: "Ensure your website performs flawlessly on all devices with mobile-first design principles.",
       result: "+156% mobile conversions",
       color: "primary",

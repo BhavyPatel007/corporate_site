@@ -42,7 +42,7 @@ export function Header() {
             ))}
             <Button 
               asChild
-              className="bg-primary text-primary-foreground px-4 lg:px-6 py-2 rounded-2xl hover:bg-primary/90 transition-colors"
+              className="btn-primary px-4 lg:px-6"
               data-testid="cta-button-header"
             >
               <Link href="/contact">Get Started</Link>
